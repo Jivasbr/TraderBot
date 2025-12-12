@@ -1,0 +1,13 @@
+{
+  "email": "SEU_EMAIL_AQUI",
+  "password": "SUA_SENHA_AQUI",
+  "account_mode": "PRACTICE",
+  "trade_amount": 5.0,
+  "min_payout_percent": 60.0,
+  "stop_loss": -50.0,
+  "stop_gain": 50.0,
+  "lookback_resistance": 40,
+  "timeframe_seconds": 300,
+  "max_candles": 80,
+  "check_interval_seconds": 5
+}
